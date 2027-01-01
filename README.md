@@ -1,3 +1,3 @@
 # About Me:
-Reinforcement Learning & Optimization
+Reinforcement Learning & Optimization for Wireless Communication
 
